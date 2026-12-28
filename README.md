@@ -52,6 +52,6 @@ HMC_PRIOR=baseline python revision/hmc.py
 
 Model selection in Tables 7 and 10 and the last row of Table 9 use the BIC values from `catalogue_bounds.py` and `external_models.py`, stored in `revision/out/catalogue_bic_all_models.csv`.
 
-## Funding
+## Project and funding
 
-Supported by the Scientific and Technological Research Council of Türkiye (TÜBİTAK), 1001 programme, Project No. 123Y476.
+This work was carried out within the project "Preparation of Landslide Hazard Maps for Risk Assessment Processes Following the February 6, 2023 Earthquakes and the March 15, 2023 Flood Disasters" (2024–2026), supported by the Scientific and Technological Research Council of Türkiye (TÜBİTAK) under the 1001 programme, Project No. 123Y476.
