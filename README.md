@@ -1,6 +1,8 @@
-# Flexible power-generalized Lindley–Benini (FPGLB) distribution: replication code
+# Earthquake waiting times after the 2023 Kahramanmaraş earthquakes
 
-Code and simulation results for "Stable Likelihood and Bayesian Computation for a Censored Lindley–Benini Gamma Mixture: Simulation and Aftershock Analysis". The earthquake records are obtained from AFAD; see `data/README.md`.
+On 6 February 2023, two major earthquakes (Mw 7.7 and 7.6) struck Kahramanmaraş, Türkiye. In the following year AFAD recorded 9,403 earthquakes of magnitude 2.5 or larger in the 11 affected provinces, some seconds apart and others separated by weeks. This repository contains the code used to model the time between successive earthquakes, for the whole region and province by province.
+
+The waiting times are described with the flexible power-generalized Lindley–Benini (FPGLB) distribution and compared with ten other models. The analysis also examines how the results change with the magnitude threshold, the time window and the recording of near-simultaneous events. The earthquake records come from AFAD; see `data/README.md`.
 
 ## Contents
 
