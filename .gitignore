@@ -1,0 +1,4 @@
+data/*.csv
+*.so
+__pycache__/
+*.npy
